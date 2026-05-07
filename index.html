@@ -1,0 +1,478 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Start Company</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+header{
+    background:#002147;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo h1{
+    font-size:28px;
+}
+
+nav{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#0056b3;
+    padding:10px 18px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#007bff;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('images/logoo.png');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:800px;
+    margin:auto;
+}
+
+.search-box{
+    margin-top:35px;
+}
+
+.search-box input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    background:#007bff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#0056b3;
+}
+
+.result-box{
+    margin-top:25px;
+    display:none;
+    background:white;
+    color:black;
+    max-width:450px;
+    margin-left:auto;
+    margin-right:auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+.result-box button{
+    margin-top:10px;
+    padding:10px 18px;
+    background:green;
+    border:none;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.section{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:20px;
+    font-size:35px;
+    color:#002147;
+}
+
+.section p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.staff-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.staff-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:280px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.staff-card img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.staff-card h3{
+    margin-top:15px;
+}
+
+.impact{
+    background:#002147;
+    color:white;
+}
+
+.impact-container{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.counter-box h3{
+    font-size:50px;
+}
+
+.counter-box p{
+    font-size:20px;
+}
+
+.testimonials{
+    overflow:hidden;
+    position:relative;
+    background:white;
+}
+
+.slider{
+    display:flex;
+    width:400%;
+    animation:slide 16s infinite;
+}
+
+.testimonial-card{
+    width:100%;
+    padding:40px;
+    text-align:center;
+}
+
+.testimonial-card img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.testimonial-card p{
+    max-width:600px;
+    margin:auto;
+    line-height:1.8;
+}
+
+@keyframes slide{
+    0%{margin-left:0;}
+    20%{margin-left:0;}
+
+    25%{margin-left:-100%;}
+    45%{margin-left:-100%;}
+
+    50%{margin-left:-200%;}
+    70%{margin-left:-200%;}
+
+    75%{margin-left:-300%;}
+    95%{margin-left:-300%;}
+
+    100%{margin-left:0;}
+}
+
+.contact{
+    background:#e9ecef;
+}
+
+footer{
+    background:#00152e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h2{
+    font-size:35px;
+}
+
+.search-box input{
+    width:90%;
+    margin-bottom:10px;
+}
+
+nav{
+    justify-content:center;
+    margin-top:15px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logoo.png" alt="Elite Start Logo">
+<h1>Elite Start</h1>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Elite Start Company</h2>
+
+<p>
+Elite Start Company helps South African citizens with professional case assistance and support. 
+We work hard to connect every suitable case with a suitable lawyer for proper legal assistance and guidance.
+</p>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search case reference">
+<button onclick="searchCase()">Search</button>
+</div>
+
+<div class="result-box" id="resultBox">
+<h3>Mr L Weavers</h3>
+<p><strong>Reference:</strong> ESCR-23541</p>
+<p><strong>Status:</strong> Claimed Successfully</p>
+
+<a href="https://form.jotform.com/261201839436052" target="_blank">
+<button>Withdraw</button>
+</a>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>About Elite Start</h2>
+
+<p>
+Elite Start Company is dedicated to helping people receive proper legal support for their cases. 
+Our mission is to connect clients with experienced legal professionals and ensure every suitable case 
+receives a suitable lawyer. We focus on professionalism, trust, guidance, and client satisfaction.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Our Staff Members</h2>
+
+<div class="staff-container">
+
+<div class="staff-card">
+<img src="images/stuff2.png" alt="CEO">
+<h3>Michael Ndebele</h3>
+<p>Chief Executive Officer (CEO)</p>
+</div>
+
+<div class="staff-card">
+<img src="images/stuff1.png" alt="Administrator">
+<h3>Fezeka Sibisi</h3>
+<p>Administrator</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section impact">
+
+    <h2>Impact in Society</h2>
+
+    <div class="impact-container">
+    
+      <div class="counter-box">
+        <h3 id="years">0</h3>
+        <p>Years of Service</p>
+      </div>
+    
+      <div class="counter-box">
+        <h3 id="clients">0</h3>
+        <p>Clients Assisted</p>
+      </div>
+    
+    </div>
+</div>
+
+</section>
+
+<section class="section testimonials">
+
+<h2>Testimonials</h2>
+
+<div class="slider">
+
+<div class="testimonial-card">
+<img src="images/test1.png" alt="Testimonial">
+<h3>Sarah Mokuena</h3>
+<p>
+"Elite Start gave me professional assistance and guided me throughout my case process. Their service was excellent."
+</p>
+</div>
+
+<div class="testimonial-card">
+<img src="images/test2.png" alt="Testimonial">
+<h3>James Naidoo</h3>
+<p>
+"I appreciate the support and communication from Elite Start. The team was respectful and very helpful."
+</p>
+</div>
+
+<div class="testimonial-card">
+<img src="images/test3.png" alt="Testimonial">
+<h3>Jabu Sithole</h3>
+<p>
+"The professionalism from Elite Start Company is outstanding. They connected me with the right legal support."
+</p>
+</div>
+
+<div class="testimonial-card">
+<img src="images/test4.png" alt="Testimonial">
+<h3>David Masango</h3>
+<p>
+"I highly recommend Elite Start Company. Their staff made everything simple and easy to understand."
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section contact">
+
+<h2>Contact Details</h2>
+
+<p><strong>Email:</strong> admin@elitestartt.com</p>
+<p><strong>Email:</strong> ceo@elitestartt.com</p>
+<p><strong>Email:</strong> attorney@elitestartt.com</p>
+<p><strong>Tel:</strong> 033 205 0689</p>
+
+</section>
+
+<footer>
+<p>© 2026 Elite Start Company. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+function searchCase(){
+
+let input = document.getElementById("searchInput").value;
+let result = document.getElementById("resultBox");
+
+if(input === "ESCR-23541"){
+    result.style.display = "block";
+}else{
+    alert("No case found.");
+    result.style.display = "none";
+}
+
+}
+
+function animateValue(id, start, end, duration){
+
+let obj = document.getElementById(id);
+let range = end - start;
+let current = start;
+let increment = end > start ? 1 : -1;
+let stepTime = Math.abs(Math.floor(duration / range));
+
+let timer = setInterval(function(){
+
+current += increment;
+obj.innerHTML = current;
+
+if(current == end){
+clearInterval(timer);
+}
+
+}, stepTime);
+
+}
+
+animateValue("years", 0, 3, 2000);
+animateValue("clients", 0, 150, 3000);
+
+</script>
+
+</body>
+</html>
+```

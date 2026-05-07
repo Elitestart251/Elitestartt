@@ -1,0 +1,21 @@
+.impact-container {
+    display: flex;
+    gap: 40px; /* space between the boxes */
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.counter-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.counter-box h3 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.counter-box p {
+    margin-top: 10px;
+}
